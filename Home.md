@@ -20,7 +20,7 @@ DU 시간표는 대구대학교 종합정보시스템과 연동하여 학생들�
 ![4 시간표-버튼](https://github.com/yunsungdaegu/DaeguUnivTimetable/assets/129020723/6119212c-5849-47b0-980f-cf220c4bde1d)
 
 시간표 화면 우측 상단의 메뉴 버튼들입니다. 왼쪽부터
-* 라이선스 정보
+* [라이선스 정보](https://github.com/yunsungdaegu/DaeguUnivTimetable/wiki#license)
 * [학기 재선택](https://github.com/yunsungdaegu/DaeguUnivTimetable/wiki#%ED%95%99%EA%B8%B0-%EC%84%A0%ED%83%9D)
 * 앱 종료
 
