@@ -29,3 +29,19 @@ DU 시간표는 대구대학교 종합정보시스템과 연동하여 학생들�
 ![시간표 최종 3 (1)](https://github.com/yunsungdaegu/DaeguUnivTimetable/assets/129020723/4f4de9c4-2eb9-40c4-b358-0027c19d24ff)
 
 시간표 화면의 중앙 시간표에서 강의실 위치를 찾고 싶은 강의를 터치하면 당신의 휴대폰에 설치되어있는 지도 앱을 통해 해당 강의의 강의실 건물 위치를 찾아줍니다.
+
+## License
+
+    Copyright 2023 yunsungdaegu and 0MinJ and sungjun-choi.
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
